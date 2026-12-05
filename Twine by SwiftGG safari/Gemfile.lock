@@ -154,7 +154,7 @@ GEM
       domain_name (~> 0.5)
     httpclient (2.8.3)
     jmespath (1.6.2)
-    json (2.9.1)
+    json (2.19.9)
     jwt (2.9.3)
       base64
     mini_magick (4.13.2)
@@ -213,6 +213,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-21
+  x86_64-linux
 
 DEPENDENCIES
   fastlane
